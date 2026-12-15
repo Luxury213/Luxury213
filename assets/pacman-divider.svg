@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 42" width="850" height="42" role="img" aria-label="Pac-Man Divider">
+  <rect width="850" height="42" fill="#0b0e14" rx="6"/>
+  <line x1="16" y1="21" x2="834" y2="21" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="3,18"/>
+
+  <!-- Pellets -->
+  <g fill="#ffe600" opacity="0.85">
+    <circle cx="120" cy="21" r="2.5"/>
+    <circle cx="170" cy="21" r="2.5"/>
+    <circle cx="220" cy="21" r="2.5"/>
+    <circle cx="270" cy="21" r="2.5"/>
+    <circle cx="320" cy="21" r="2.5"/>
+    <circle cx="370" cy="21" r="2.5"/>
+    <circle cx="420" cy="21" r="2.5"/>
+    <circle cx="470" cy="21" r="2.5"/>
+    <circle cx="520" cy="21" r="2.5"/>
+    <circle cx="570" cy="21" r="2.5"/>
+    <circle cx="620" cy="21" r="2.5"/>
+    <circle cx="670" cy="21" r="2.5"/>
+    <circle cx="720" cy="21" r="2.5"/>
+    <circle cx="770" cy="21" r="3.8"/>
+  </g>
+
+  <!-- Moving Pac-Man -->
+  <g>
+    <circle cx="0" cy="21" r="11" fill="#ffe600"/>
+    <polygon points="0,21 12,13 12,29" fill="#0b0e14">
+      <animate attributeName="points" values="0,21 12,13 12,29; 0,21 12,20 12,22; 0,21 12,13 12,29" dur="0.35s" repeatCount="indefinite"/>
+    </polygon>
+    <animateTransform attributeName="transform" type="translate" from="30 0" to="820 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Ghost Chasing -->
+  <g>
+    <path d="M -9 29 L -9 18 A 9 9 0 0 1 9 18 L 9 29 L 5 25 L 0 29 L -5 25 Z" fill="#ff2a85"/>
+    <circle cx="-3" cy="17" r="2.2" fill="#ffffff"/>
+    <circle cx="4" cy="17" r="2.2" fill="#ffffff"/>
+    <circle cx="-2.2" cy="17" r="1" fill="#090d16"/>
+    <circle cx="4.8" cy="17" r="1" fill="#090d16"/>
+    <animateTransform attributeName="transform" type="translate" from="-15 0" to="775 0" dur="8s" repeatCount="indefinite"/>
+  </g>
+</svg>
