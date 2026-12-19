@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 212" width="850" height="212" role="img" aria-label="Pac-Man Language Share and Breakout 12-Month Activity">
+  <!-- Left Card: Pac-Man Language Share -->
+  <rect x="0.5" y="0.5" width="417" height="211" rx="12" fill="#0d1117" stroke="#21262d"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" letter-spacing="0.6">PAC-MAN · LANGUAGE SHARE</text>
+  <text x="394" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6e7681">34 REPOS</text>
+
+  <g>
+    <rect x="24" y="44" width="370" height="38" rx="8" fill="#090d13" stroke="#21262d"/>
+    <rect x="36.00" y="75" width="140.34" height="3" fill="#38bdf8"/>
+    <rect x="176.34" y="75" width="57.72" height="3" fill="#3178c6"/>
+    <rect x="234.06" y="75" width="33.87" height="3" fill="#f43f5e"/>
+    <rect x="267.93" y="75" width="32.49" height="3" fill="#00b4ab"/>
+    <rect x="300.42" y="75" width="31.11" height="3" fill="#f97316"/>
+    <rect x="331.53" y="75" width="50.47" height="3" fill="#a78bfa"/>
+    <circle cx="44.0" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="58.5" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="73.0" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="87.5" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="102.0" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="116.5" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="131.0" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="145.5" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="160.0" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="174.5" cy="60" r="2.8" fill="#38bdf8"/>
+    <circle cx="189.0" cy="60" r="2.8" fill="#3178c6"/>
+    <circle cx="203.5" cy="60" r="2.8" fill="#3178c6"/>
+    <circle cx="218.0" cy="60" r="2.8" fill="#3178c6"/>
+    <circle cx="232.5" cy="60" r="2.8" fill="#3178c6"/>
+    <circle cx="247.0" cy="60" r="2.8" fill="#f43f5e"/>
+    <circle cx="261.5" cy="60" r="2.8" fill="#f43f5e"/>
+    <circle cx="276.0" cy="60" r="2.8" fill="#00b4ab"/>
+    <circle cx="290.5" cy="60" r="2.8" fill="#00b4ab"/>
+    <circle cx="305.0" cy="60" r="2.8" fill="#f97316"/>
+    <circle cx="319.5" cy="60" r="2.8" fill="#f97316"/>
+    <circle cx="334.0" cy="60" r="2.8" fill="#a78bfa"/>
+    <circle cx="348.5" cy="60" r="2.8" fill="#a78bfa"/>
+    <circle cx="363.0" cy="60" r="2.8" fill="#a78bfa"/>
+    <circle cx="377.5" cy="60" r="2.8" fill="#a78bfa"/>
+    <g>
+      <circle cx="0" cy="60" r="7.5" fill="#facc15"/>
+      <polygon points="0,60 8,54 8,66" fill="#090d13">
+        <animate attributeName="points" values="0,60 8,54 8,66; 0,60 8,59.5 8,60.5; 0,60 8,54 8,66" dur="0.35s" repeatCount="indefinite"/>
+      </polygon>
+      <animateTransform attributeName="transform" type="translate" from="38 0" to="380 0" dur="7.5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="24" y="101" width="8" height="8" rx="2" fill="#38bdf8"/>
+    <text x="38" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Python</text>
+    <text x="198" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">40.6%</text>
+    <rect x="24" y="115" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="24" y="115" width="71" height="3" rx="1.5" fill="#38bdf8"/>
+  </g>
+  <g>
+    <rect x="218" y="101" width="8" height="8" rx="2" fill="#3178c6"/>
+    <text x="232" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">TypeScript</text>
+    <text x="392" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">16.7%</text>
+    <rect x="218" y="115" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="218" y="115" width="29" height="3" rx="1.5" fill="#3178c6"/>
+  </g>
+  <g>
+    <rect x="24" y="135" width="8" height="8" rx="2" fill="#f43f5e"/>
+    <text x="38" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Java</text>
+    <text x="198" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.8%</text>
+    <rect x="24" y="149" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="24" y="149" width="17" height="3" rx="1.5" fill="#f43f5e"/>
+  </g>
+  <g>
+    <rect x="218" y="135" width="8" height="8" rx="2" fill="#00b4ab"/>
+    <text x="232" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Dart</text>
+    <text x="392" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.4%</text>
+    <rect x="218" y="149" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="218" y="149" width="16" height="3" rx="1.5" fill="#00b4ab"/>
+  </g>
+  <g>
+    <rect x="24" y="169" width="8" height="8" rx="2" fill="#f97316"/>
+    <text x="38" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">HTML / CSS</text>
+    <text x="198" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.0%</text>
+    <rect x="24" y="183" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="24" y="183" width="16" height="3" rx="1.5" fill="#f97316"/>
+  </g>
+  <g>
+    <rect x="218" y="169" width="8" height="8" rx="2" fill="#a78bfa"/>
+    <text x="232" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">C/C++ &amp; Other</text>
+    <text x="392" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">14.6%</text>
+    <rect x="218" y="183" width="174" height="3" rx="1.5" fill="#161b22"/>
+    <rect x="218" y="183" width="25" height="3" rx="1.5" fill="#a78bfa"/>
+  </g>
+
+  <!-- Right Card: Breakout 12-Month Activity -->
+  <rect x="432.5" y="0.5" width="417" height="211" rx="12" fill="#0d1117" stroke="#21262d"/>
+  <text x="456" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" letter-spacing="0.6">BREAKOUT · 12M ACTIVITY</text>
+  <text x="826" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6e7681">PEAK Mar (86)</text>
+
+  <g>
+    <rect x="456" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text x="500" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">222</text>
+    <text x="500" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">CONTRIBUTIONS</text>
+  </g>
+  <g>
+    <rect x="550" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text x="594" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">65</text>
+    <text x="594" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">ACTIVE DAYS</text>
+  </g>
+  <g>
+    <rect x="644" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text x="688" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">12d</text>
+    <text x="688" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">BEST STREAK</text>
+  </g>
+  <g>
+    <rect x="738" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
+    <text x="782" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">36</text>
+    <text x="782" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">PUBLIC REPOS</text>
+  </g>
+
+  <g>
+    <rect x="456" y="92" width="370" height="106" rx="8" fill="#090d13" stroke="#21262d"/>
+    <rect x="466.0" y="151" width="22" height="3" rx="1" fill="#161b22"/>
+    <text x="477.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jan</text>
+    <rect x="495.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="506.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Feb</text>
+    <rect x="525.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <rect x="525.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
+    <rect x="525.0" y="127" width="22" height="7" rx="1.8" fill="#26a641"/>
+    <rect x="525.0" y="117" width="22" height="7" rx="1.8" fill="#39d353"/>
+    <rect x="525.0" y="107" width="22" height="7" rx="1.8" fill="#38bdf8"/>
+    <text x="536.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Mar</text>
+    <rect x="554.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="565.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Apr</text>
+    <rect x="584.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="595.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">May</text>
+    <rect x="613.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="624.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jun</text>
+    <rect x="643.0" y="151" width="22" height="3" rx="1" fill="#161b22"/>
+    <text x="654.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jul</text>
+    <rect x="672.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="683.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Aug</text>
+    <rect x="702.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <rect x="702.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
+    <text x="713.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Sep</text>
+    <rect x="731.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <text x="742.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Oct</text>
+    <rect x="761.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <rect x="761.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
+    <text x="772.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Nov</text>
+    <rect x="790.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
+    <rect x="790.5" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
+    <text x="801.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Dec</text>
+    <!-- Synchronized Breakout Paddle & Ball -->
+    <rect x="480" y="174" width="34" height="3.5" rx="1.75" fill="#38bdf8">
+      <animate attributeName="x" values="480;538;610;688;750;653;560;513;480" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="497" cy="171" r="2.8" fill="#f0f6fc">
+      <animate attributeName="cx" values="497;555;627;705;767;670;577;530;497" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="171;157;171;157;171;157;171;157;171" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
