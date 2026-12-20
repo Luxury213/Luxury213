@@ -1,159 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 212" width="850" height="212" role="img" aria-label="Pac-Man Language Share and Breakout 12-Month Activity">
-  <!-- Left Card: Pac-Man Language Share -->
-  <rect x="0.5" y="0.5" width="417" height="211" rx="12" fill="#0d1117" stroke="#21262d"/>
-  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" letter-spacing="0.6">PAC-MAN · LANGUAGE SHARE</text>
-  <text x="394" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6e7681">34 REPOS</text>
-
-  <g>
-    <rect x="24" y="44" width="370" height="38" rx="8" fill="#090d13" stroke="#21262d"/>
-    <rect x="36.00" y="75" width="140.34" height="3" fill="#38bdf8"/>
-    <rect x="176.34" y="75" width="57.72" height="3" fill="#3178c6"/>
-    <rect x="234.06" y="75" width="33.87" height="3" fill="#f43f5e"/>
-    <rect x="267.93" y="75" width="32.49" height="3" fill="#00b4ab"/>
-    <rect x="300.42" y="75" width="31.11" height="3" fill="#f97316"/>
-    <rect x="331.53" y="75" width="50.47" height="3" fill="#a78bfa"/>
-    <circle cx="44.0" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="58.5" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="73.0" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="87.5" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="102.0" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="116.5" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="131.0" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="145.5" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="160.0" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="174.5" cy="60" r="2.8" fill="#38bdf8"/>
-    <circle cx="189.0" cy="60" r="2.8" fill="#3178c6"/>
-    <circle cx="203.5" cy="60" r="2.8" fill="#3178c6"/>
-    <circle cx="218.0" cy="60" r="2.8" fill="#3178c6"/>
-    <circle cx="232.5" cy="60" r="2.8" fill="#3178c6"/>
-    <circle cx="247.0" cy="60" r="2.8" fill="#f43f5e"/>
-    <circle cx="261.5" cy="60" r="2.8" fill="#f43f5e"/>
-    <circle cx="276.0" cy="60" r="2.8" fill="#00b4ab"/>
-    <circle cx="290.5" cy="60" r="2.8" fill="#00b4ab"/>
-    <circle cx="305.0" cy="60" r="2.8" fill="#f97316"/>
-    <circle cx="319.5" cy="60" r="2.8" fill="#f97316"/>
-    <circle cx="334.0" cy="60" r="2.8" fill="#a78bfa"/>
-    <circle cx="348.5" cy="60" r="2.8" fill="#a78bfa"/>
-    <circle cx="363.0" cy="60" r="2.8" fill="#a78bfa"/>
-    <circle cx="377.5" cy="60" r="2.8" fill="#a78bfa"/>
-    <g>
-      <circle cx="0" cy="60" r="7.5" fill="#facc15"/>
-      <polygon points="0,60 8,54 8,66" fill="#090d13">
-        <animate attributeName="points" values="0,60 8,54 8,66; 0,60 8,59.5 8,60.5; 0,60 8,54 8,66" dur="0.35s" repeatCount="indefinite"/>
-      </polygon>
-      <animateTransform attributeName="transform" type="translate" from="38 0" to="380 0" dur="7.5s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 300" width="850" height="300" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-variant-numeric="tabular-nums">
+  <title id="title">Languages by code size and monthly contributions</title>
+  <desc id="description">Python 39.5%, TypeScript 16.2%, Java 9.5%, Dart 9.1%, JavaScript 7.9%, Other languages 17.7%. Public profile calendar: 224 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 20, 2026, UTC.</desc>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <g fill="#1f2328">
+    <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="24" y="30" font-size="16" font-weight="650">Languages by code size</text>
+    <text x="24" y="52" font-size="13" fill="#59636e">Code bytes · 33 public non-fork repos</text>
+    <rect x="24.0000" y="73" width="145.9186" height="12" fill="#0969da"/>
+    <rect x="24" y="102" width="9" height="9" rx="2" fill="#0969da"/><text x="40" y="111" font-size="13">Python</text><text x="197" y="111" text-anchor="end" font-size="13" fill="#59636e">39.5%</text>
+    <rect x="169.9186" y="73" width="59.9532" height="12" fill="#1a7f37"/>
+    <rect x="219" y="102" width="9" height="9" rx="2" fill="#1a7f37"/><text x="235" y="111" font-size="13">TypeScript</text><text x="392" y="111" text-anchor="end" font-size="13" fill="#59636e">16.2%</text>
+    <rect x="229.8718" y="73" width="35.0482" height="12" fill="#8250df"/>
+    <rect x="24" y="130" width="9" height="9" rx="2" fill="#8250df"/><text x="40" y="139" font-size="13">Java</text><text x="197" y="139" text-anchor="end" font-size="13" fill="#59636e">9.5%</text>
+    <rect x="264.9200" y="73" width="33.6764" height="12" fill="#bc4c00"/>
+    <rect x="219" y="130" width="9" height="9" rx="2" fill="#bc4c00"/><text x="235" y="139" font-size="13">Dart</text><text x="392" y="139" text-anchor="end" font-size="13" fill="#59636e">9.1%</text>
+    <rect x="298.5964" y="73" width="29.1963" height="12" fill="#bf3989"/>
+    <rect x="24" y="158" width="9" height="9" rx="2" fill="#bf3989"/><text x="40" y="167" font-size="13">JavaScript</text><text x="197" y="167" text-anchor="end" font-size="13" fill="#59636e">7.9%</text>
+    <rect x="327.7927" y="73" width="65.2073" height="12" fill="#59636e"/>
+    <rect x="219" y="158" width="9" height="9" rx="2" fill="#59636e"/><text x="235" y="167" font-size="13">Other languages</text><text x="392" y="167" text-anchor="end" font-size="13" fill="#59636e">17.7%</text>
+    <rect x="24" y="202" width="369" height="36" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <defs>
+      <g id="language-dots"><circle cx="40.00" cy="220" r="2.7" fill="#0969da"/><circle cx="48.65" cy="220" r="2.7" fill="#0969da"/><circle cx="57.30" cy="220" r="2.7" fill="#0969da"/><circle cx="65.95" cy="220" r="2.7" fill="#0969da"/><circle cx="74.60" cy="220" r="2.7" fill="#0969da"/><circle cx="83.25" cy="220" r="2.7" fill="#0969da"/><circle cx="91.90" cy="220" r="2.7" fill="#0969da"/><circle cx="100.55" cy="220" r="2.7" fill="#0969da"/><circle cx="109.20" cy="220" r="2.7" fill="#0969da"/><circle cx="117.85" cy="220" r="2.7" fill="#0969da"/><circle cx="126.50" cy="220" r="2.7" fill="#0969da"/><circle cx="135.15" cy="220" r="2.7" fill="#0969da"/><circle cx="143.80" cy="220" r="2.7" fill="#0969da"/><circle cx="152.45" cy="220" r="2.7" fill="#0969da"/><circle cx="161.10" cy="220" r="2.7" fill="#0969da"/><circle cx="169.75" cy="220" r="2.7" fill="#0969da"/><circle cx="178.40" cy="220" r="2.7" fill="#1a7f37"/><circle cx="187.05" cy="220" r="2.7" fill="#1a7f37"/><circle cx="195.70" cy="220" r="2.7" fill="#1a7f37"/><circle cx="204.35" cy="220" r="2.7" fill="#1a7f37"/><circle cx="213.00" cy="220" r="2.7" fill="#1a7f37"/><circle cx="221.65" cy="220" r="2.7" fill="#1a7f37"/><circle cx="230.30" cy="220" r="2.7" fill="#8250df"/><circle cx="238.95" cy="220" r="2.7" fill="#8250df"/><circle cx="247.60" cy="220" r="2.7" fill="#8250df"/><circle cx="256.25" cy="220" r="2.7" fill="#8250df"/><circle cx="264.90" cy="220" r="2.7" fill="#bc4c00"/><circle cx="273.55" cy="220" r="2.7" fill="#bc4c00"/><circle cx="282.20" cy="220" r="2.7" fill="#bc4c00"/><circle cx="290.85" cy="220" r="2.7" fill="#bc4c00"/><circle cx="299.50" cy="220" r="2.7" fill="#bf3989"/><circle cx="308.15" cy="220" r="2.7" fill="#bf3989"/><circle cx="316.80" cy="220" r="2.7" fill="#bf3989"/><circle cx="325.45" cy="220" r="2.7" fill="#59636e"/><circle cx="334.10" cy="220" r="2.7" fill="#59636e"/><circle cx="342.75" cy="220" r="2.7" fill="#59636e"/><circle cx="351.40" cy="220" r="2.7" fill="#59636e"/><circle cx="360.05" cy="220" r="2.7" fill="#59636e"/><circle cx="368.70" cy="220" r="2.7" fill="#59636e"/><circle cx="377.35" cy="220" r="2.7" fill="#59636e"/></g>
+      <clipPath id="uneaten-dots">
+        <rect x="36" y="202" width="369" height="36">
+          <animate attributeName="x" values="36;390;390" keyTimes="0;.90;1" dur="6.6s" repeatCount="indefinite"/>
+        </rect>
+      </clipPath>
+    </defs>
+    <use class="still" href="#language-dots"/>
+    <use class="motion" href="#language-dots" clip-path="url(#uneaten-dots)"/>
+    <g transform="translate(31 220)" class="still">
+      <path d="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" fill="#9a6700"/>
     </g>
+    <g transform="translate(31 220)" class="motion">
+      <path d="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" fill="#9a6700">
+        <animate attributeName="d" values="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z;M6.4 -.5 A6.5 6.5 0 1 0 6.4 .5 L0 0Z;M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" dur=".36s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="31 220;385 220;385 220" keyTimes="0;.90;1" dur="6.6s" repeatCount="indefinite"/>
+    </g>
+    <text x="24" y="262" font-size="12" fill="#59636e">Each dot ≈ 2.5% of code bytes · notebooks excluded</text>
   </g>
-
-  <g>
-    <rect x="24" y="101" width="8" height="8" rx="2" fill="#38bdf8"/>
-    <text x="38" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Python</text>
-    <text x="198" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">40.6%</text>
-    <rect x="24" y="115" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="24" y="115" width="71" height="3" rx="1.5" fill="#38bdf8"/>
+  <g transform="translate(432 0)">
+  <g fill="#1f2328">
+    <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="24" y="30" font-size="16" font-weight="650">Monthly contributions</text>
+    <text x="24" y="52" font-size="13" fill="#59636e">Jan 1 – Dec 20, 2026 · UTC</text>
+    <text x="85" y="78" text-anchor="middle" font-size="18" font-weight="650">224</text>
+    <text x="85" y="95" text-anchor="middle" font-size="11" fill="#59636e">Total contributions</text><text x="209" y="78" text-anchor="middle" font-size="18" font-weight="650">66</text>
+    <text x="209" y="95" text-anchor="middle" font-size="11" fill="#59636e">Active days</text><text x="333" y="78" text-anchor="middle" font-size="18" font-weight="650">12d</text>
+    <text x="333" y="95" text-anchor="middle" font-size="11" fill="#59636e">Longest streak</text>
+    <line x1="24" y1="229" x2="393" y2="229" stroke="#d0d7de"/>
+    <g>
+        <title>Jan 2026 · 0 contributions</title>
+        <rect x="30" y="229.0000" width="18" height="0.0000" rx="2" fill="#1a7f37"/>
+        <text x="39" y="223.0000" text-anchor="middle" font-size="10.5">0</text>
+        <text x="39" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jan</text>
+      </g><g>
+        <title>Feb 2026 · 7 contributions</title>
+        <rect x="61" y="220.3721" width="18" height="8.6279" rx="2" fill="#1a7f37"/>
+        <text x="70" y="214.3721" text-anchor="middle" font-size="10.5">7</text>
+        <text x="70" y="248" text-anchor="middle" font-size="11" fill="#59636e">Feb</text>
+      </g><g>
+        <title>Mar 2026 · 86 contributions</title>
+        <rect x="92" y="123.0000" width="18" height="106.0000" rx="2" fill="#1a7f37"/>
+        <text x="101" y="117.0000" text-anchor="middle" font-size="10.5">86</text>
+        <text x="101" y="248" text-anchor="middle" font-size="11" fill="#59636e">Mar</text>
+      </g><g>
+        <title>Apr 2026 · 10 contributions</title>
+        <rect x="123" y="216.6744" width="18" height="12.3256" rx="2" fill="#1a7f37"/>
+        <text x="132" y="210.6744" text-anchor="middle" font-size="10.5">10</text>
+        <text x="132" y="248" text-anchor="middle" font-size="11" fill="#59636e">Apr</text>
+      </g><g>
+        <title>May 2026 · 10 contributions</title>
+        <rect x="154" y="216.6744" width="18" height="12.3256" rx="2" fill="#1a7f37"/>
+        <text x="163" y="210.6744" text-anchor="middle" font-size="10.5">10</text>
+        <text x="163" y="248" text-anchor="middle" font-size="11" fill="#59636e">May</text>
+      </g><g>
+        <title>Jun 2026 · 2 contributions</title>
+        <rect x="185" y="226.5349" width="18" height="2.4651" rx="2" fill="#1a7f37"/>
+        <text x="194" y="220.5349" text-anchor="middle" font-size="10.5">2</text>
+        <text x="194" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jun</text>
+      </g><g>
+        <title>Jul 2026 · 0 contributions</title>
+        <rect x="216" y="229.0000" width="18" height="0.0000" rx="2" fill="#1a7f37"/>
+        <text x="225" y="223.0000" text-anchor="middle" font-size="10.5">0</text>
+        <text x="225" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jul</text>
+      </g><g>
+        <title>Aug 2026 · 1 contributions</title>
+        <rect x="247" y="227.7674" width="18" height="1.2326" rx="2" fill="#1a7f37"/>
+        <text x="256" y="221.7674" text-anchor="middle" font-size="10.5">1</text>
+        <text x="256" y="248" text-anchor="middle" font-size="11" fill="#59636e">Aug</text>
+      </g><g>
+        <title>Sep 2026 · 26 contributions</title>
+        <rect x="278" y="196.9535" width="18" height="32.0465" rx="2" fill="#1a7f37"/>
+        <text x="287" y="190.9535" text-anchor="middle" font-size="10.5">26</text>
+        <text x="287" y="248" text-anchor="middle" font-size="11" fill="#59636e">Sep</text>
+      </g><g>
+        <title>Oct 2026 · 15 contributions</title>
+        <rect x="309" y="210.5116" width="18" height="18.4884" rx="2" fill="#1a7f37"/>
+        <text x="318" y="204.5116" text-anchor="middle" font-size="10.5">15</text>
+        <text x="318" y="248" text-anchor="middle" font-size="11" fill="#59636e">Oct</text>
+      </g><g>
+        <title>Nov 2026 · 29 contributions</title>
+        <rect x="340" y="193.2558" width="18" height="35.7442" rx="2" fill="#1a7f37"/>
+        <text x="349" y="187.2558" text-anchor="middle" font-size="10.5">29</text>
+        <text x="349" y="248" text-anchor="middle" font-size="11" fill="#59636e">Nov</text>
+      </g><g>
+        <title>Dec 2026 · 38 contributions</title>
+        <rect x="371" y="182.1628" width="18" height="46.8372" rx="2" fill="#1a7f37"/>
+        <text x="380" y="176.1628" text-anchor="middle" font-size="10.5">38</text>
+        <text x="380" y="248" text-anchor="middle" font-size="11" fill="#59636e">Dec</text>
+      </g>
+    <text x="24" y="277" font-size="12" fill="#59636e">Public profile calendar</text>
   </g>
-  <g>
-    <rect x="218" y="101" width="8" height="8" rx="2" fill="#3178c6"/>
-    <text x="232" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">TypeScript</text>
-    <text x="392" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">16.7%</text>
-    <rect x="218" y="115" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="218" y="115" width="29" height="3" rx="1.5" fill="#3178c6"/>
-  </g>
-  <g>
-    <rect x="24" y="135" width="8" height="8" rx="2" fill="#f43f5e"/>
-    <text x="38" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Java</text>
-    <text x="198" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.8%</text>
-    <rect x="24" y="149" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="24" y="149" width="17" height="3" rx="1.5" fill="#f43f5e"/>
-  </g>
-  <g>
-    <rect x="218" y="135" width="8" height="8" rx="2" fill="#00b4ab"/>
-    <text x="232" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Dart</text>
-    <text x="392" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.4%</text>
-    <rect x="218" y="149" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="218" y="149" width="16" height="3" rx="1.5" fill="#00b4ab"/>
-  </g>
-  <g>
-    <rect x="24" y="169" width="8" height="8" rx="2" fill="#f97316"/>
-    <text x="38" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">HTML / CSS</text>
-    <text x="198" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">9.0%</text>
-    <rect x="24" y="183" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="24" y="183" width="16" height="3" rx="1.5" fill="#f97316"/>
-  </g>
-  <g>
-    <rect x="218" y="169" width="8" height="8" rx="2" fill="#a78bfa"/>
-    <text x="232" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">C/C++ &amp; Other</text>
-    <text x="392" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">14.6%</text>
-    <rect x="218" y="183" width="174" height="3" rx="1.5" fill="#161b22"/>
-    <rect x="218" y="183" width="25" height="3" rx="1.5" fill="#a78bfa"/>
-  </g>
-
-  <!-- Right Card: Breakout 12-Month Activity -->
-  <rect x="432.5" y="0.5" width="417" height="211" rx="12" fill="#0d1117" stroke="#21262d"/>
-  <text x="456" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" letter-spacing="0.6">BREAKOUT · 12M ACTIVITY</text>
-  <text x="826" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6e7681">PEAK Mar (86)</text>
-
-  <g>
-    <rect x="456" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
-    <text x="500" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">222</text>
-    <text x="500" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">CONTRIBUTIONS</text>
-  </g>
-  <g>
-    <rect x="550" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
-    <text x="594" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">65</text>
-    <text x="594" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">ACTIVE DAYS</text>
-  </g>
-  <g>
-    <rect x="644" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
-    <text x="688" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">12d</text>
-    <text x="688" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">BEST STREAK</text>
-  </g>
-  <g>
-    <rect x="738" y="42" width="88" height="40" rx="6" fill="#161b22" stroke="#21262d"/>
-    <text x="782" y="60" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">36</text>
-    <text x="782" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">PUBLIC REPOS</text>
-  </g>
-
-  <g>
-    <rect x="456" y="92" width="370" height="106" rx="8" fill="#090d13" stroke="#21262d"/>
-    <rect x="466.0" y="151" width="22" height="3" rx="1" fill="#161b22"/>
-    <text x="477.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jan</text>
-    <rect x="495.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="506.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Feb</text>
-    <rect x="525.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <rect x="525.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
-    <rect x="525.0" y="127" width="22" height="7" rx="1.8" fill="#26a641"/>
-    <rect x="525.0" y="117" width="22" height="7" rx="1.8" fill="#39d353"/>
-    <rect x="525.0" y="107" width="22" height="7" rx="1.8" fill="#38bdf8"/>
-    <text x="536.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Mar</text>
-    <rect x="554.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="565.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Apr</text>
-    <rect x="584.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="595.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">May</text>
-    <rect x="613.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="624.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jun</text>
-    <rect x="643.0" y="151" width="22" height="3" rx="1" fill="#161b22"/>
-    <text x="654.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Jul</text>
-    <rect x="672.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="683.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Aug</text>
-    <rect x="702.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <rect x="702.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
-    <text x="713.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Sep</text>
-    <rect x="731.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <text x="742.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Oct</text>
-    <rect x="761.0" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <rect x="761.0" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
-    <text x="772.0" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Nov</text>
-    <rect x="790.5" y="147" width="22" height="7" rx="1.8" fill="#0e4429"/>
-    <rect x="790.5" y="137" width="22" height="7" rx="1.8" fill="#006d32"/>
-    <text x="801.5" y="191" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Dec</text>
-    <!-- Synchronized Breakout Paddle & Ball -->
-    <rect x="480" y="174" width="34" height="3.5" rx="1.75" fill="#38bdf8">
-      <animate attributeName="x" values="480;538;610;688;750;653;560;513;480" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
-    </rect>
-    <circle cx="497" cy="171" r="2.8" fill="#f0f6fc">
-      <animate attributeName="cx" values="497;555;627;705;767;670;577;530;497" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="171;157;171;157;171;157;171;157;171" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="6.4s" repeatCount="indefinite"/>
-    </circle>
   </g>
 </svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 612" width="418" height="612" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-variant-numeric="tabular-nums">
+  <title id="title">Languages by code size and monthly contributions</title>
+  <desc id="description">Python 39.5%, TypeScript 16.2%, Java 9.5%, Dart 9.1%, JavaScript 7.9%, Other languages 17.7%. Public profile calendar: 224 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 20, 2026, UTC.</desc>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <g fill="#1f2328">
+    <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="24" y="30" font-size="16" font-weight="650">Languages by code size</text>
+    <text x="24" y="52" font-size="13" fill="#59636e">Code bytes · 33 public non-fork repos</text>
+    <rect x="24.0000" y="73" width="145.9186" height="12" fill="#0969da"/>
+    <rect x="24" y="102" width="9" height="9" rx="2" fill="#0969da"/><text x="40" y="111" font-size="13">Python</text><text x="197" y="111" text-anchor="end" font-size="13" fill="#59636e">39.5%</text>
+    <rect x="169.9186" y="73" width="59.9532" height="12" fill="#1a7f37"/>
+    <rect x="219" y="102" width="9" height="9" rx="2" fill="#1a7f37"/><text x="235" y="111" font-size="13">TypeScript</text><text x="392" y="111" text-anchor="end" font-size="13" fill="#59636e">16.2%</text>
+    <rect x="229.8718" y="73" width="35.0482" height="12" fill="#8250df"/>
+    <rect x="24" y="130" width="9" height="9" rx="2" fill="#8250df"/><text x="40" y="139" font-size="13">Java</text><text x="197" y="139" text-anchor="end" font-size="13" fill="#59636e">9.5%</text>
+    <rect x="264.9200" y="73" width="33.6764" height="12" fill="#bc4c00"/>
+    <rect x="219" y="130" width="9" height="9" rx="2" fill="#bc4c00"/><text x="235" y="139" font-size="13">Dart</text><text x="392" y="139" text-anchor="end" font-size="13" fill="#59636e">9.1%</text>
+    <rect x="298.5964" y="73" width="29.1963" height="12" fill="#bf3989"/>
+    <rect x="24" y="158" width="9" height="9" rx="2" fill="#bf3989"/><text x="40" y="167" font-size="13">JavaScript</text><text x="197" y="167" text-anchor="end" font-size="13" fill="#59636e">7.9%</text>
+    <rect x="327.7927" y="73" width="65.2073" height="12" fill="#59636e"/>
+    <rect x="219" y="158" width="9" height="9" rx="2" fill="#59636e"/><text x="235" y="167" font-size="13">Other languages</text><text x="392" y="167" text-anchor="end" font-size="13" fill="#59636e">17.7%</text>
+    <rect x="24" y="202" width="369" height="36" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+    <defs>
+      <g id="language-dots"><circle cx="40.00" cy="220" r="2.7" fill="#0969da"/><circle cx="48.65" cy="220" r="2.7" fill="#0969da"/><circle cx="57.30" cy="220" r="2.7" fill="#0969da"/><circle cx="65.95" cy="220" r="2.7" fill="#0969da"/><circle cx="74.60" cy="220" r="2.7" fill="#0969da"/><circle cx="83.25" cy="220" r="2.7" fill="#0969da"/><circle cx="91.90" cy="220" r="2.7" fill="#0969da"/><circle cx="100.55" cy="220" r="2.7" fill="#0969da"/><circle cx="109.20" cy="220" r="2.7" fill="#0969da"/><circle cx="117.85" cy="220" r="2.7" fill="#0969da"/><circle cx="126.50" cy="220" r="2.7" fill="#0969da"/><circle cx="135.15" cy="220" r="2.7" fill="#0969da"/><circle cx="143.80" cy="220" r="2.7" fill="#0969da"/><circle cx="152.45" cy="220" r="2.7" fill="#0969da"/><circle cx="161.10" cy="220" r="2.7" fill="#0969da"/><circle cx="169.75" cy="220" r="2.7" fill="#0969da"/><circle cx="178.40" cy="220" r="2.7" fill="#1a7f37"/><circle cx="187.05" cy="220" r="2.7" fill="#1a7f37"/><circle cx="195.70" cy="220" r="2.7" fill="#1a7f37"/><circle cx="204.35" cy="220" r="2.7" fill="#1a7f37"/><circle cx="213.00" cy="220" r="2.7" fill="#1a7f37"/><circle cx="221.65" cy="220" r="2.7" fill="#1a7f37"/><circle cx="230.30" cy="220" r="2.7" fill="#8250df"/><circle cx="238.95" cy="220" r="2.7" fill="#8250df"/><circle cx="247.60" cy="220" r="2.7" fill="#8250df"/><circle cx="256.25" cy="220" r="2.7" fill="#8250df"/><circle cx="264.90" cy="220" r="2.7" fill="#bc4c00"/><circle cx="273.55" cy="220" r="2.7" fill="#bc4c00"/><circle cx="282.20" cy="220" r="2.7" fill="#bc4c00"/><circle cx="290.85" cy="220" r="2.7" fill="#bc4c00"/><circle cx="299.50" cy="220" r="2.7" fill="#bf3989"/><circle cx="308.15" cy="220" r="2.7" fill="#bf3989"/><circle cx="316.80" cy="220" r="2.7" fill="#bf3989"/><circle cx="325.45" cy="220" r="2.7" fill="#59636e"/><circle cx="334.10" cy="220" r="2.7" fill="#59636e"/><circle cx="342.75" cy="220" r="2.7" fill="#59636e"/><circle cx="351.40" cy="220" r="2.7" fill="#59636e"/><circle cx="360.05" cy="220" r="2.7" fill="#59636e"/><circle cx="368.70" cy="220" r="2.7" fill="#59636e"/><circle cx="377.35" cy="220" r="2.7" fill="#59636e"/></g>
+      <clipPath id="uneaten-dots">
+        <rect x="36" y="202" width="369" height="36">
+          <animate attributeName="x" values="36;390;390" keyTimes="0;.90;1" dur="6.6s" repeatCount="indefinite"/>
+        </rect>
+      </clipPath>
+    </defs>
+    <use class="still" href="#language-dots"/>
+    <use class="motion" href="#language-dots" clip-path="url(#uneaten-dots)"/>
+    <g transform="translate(31 220)" class="still">
+      <path d="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" fill="#9a6700"/>
+    </g>
+    <g transform="translate(31 220)" class="motion">
+      <path d="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" fill="#9a6700">
+        <animate attributeName="d" values="M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z;M6.4 -.5 A6.5 6.5 0 1 0 6.4 .5 L0 0Z;M5 -4 A6.5 6.5 0 1 0 5 4 L0 0Z" dur=".36s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="31 220;385 220;385 220" keyTimes="0;.90;1" dur="6.6s" repeatCount="indefinite"/>
+    </g>
+    <text x="24" y="262" font-size="12" fill="#59636e">Each dot ≈ 2.5% of code bytes · notebooks excluded</text>
+  </g>
+  <g transform="translate(0 312)">
+  <g fill="#1f2328">
+    <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="24" y="30" font-size="16" font-weight="650">Monthly contributions</text>
+    <text x="24" y="52" font-size="13" fill="#59636e">Jan 1 – Dec 20, 2026 · UTC</text>
+    <text x="85" y="78" text-anchor="middle" font-size="18" font-weight="650">224</text>
+    <text x="85" y="95" text-anchor="middle" font-size="11" fill="#59636e">Total contributions</text><text x="209" y="78" text-anchor="middle" font-size="18" font-weight="650">66</text>
+    <text x="209" y="95" text-anchor="middle" font-size="11" fill="#59636e">Active days</text><text x="333" y="78" text-anchor="middle" font-size="18" font-weight="650">12d</text>
+    <text x="333" y="95" text-anchor="middle" font-size="11" fill="#59636e">Longest streak</text>
+    <line x1="24" y1="229" x2="393" y2="229" stroke="#d0d7de"/>
+    <g>
+        <title>Jan 2026 · 0 contributions</title>
+        <rect x="30" y="229.0000" width="18" height="0.0000" rx="2" fill="#1a7f37"/>
+        <text x="39" y="223.0000" text-anchor="middle" font-size="10.5">0</text>
+        <text x="39" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jan</text>
+      </g><g>
+        <title>Feb 2026 · 7 contributions</title>
+        <rect x="61" y="220.3721" width="18" height="8.6279" rx="2" fill="#1a7f37"/>
+        <text x="70" y="214.3721" text-anchor="middle" font-size="10.5">7</text>
+        <text x="70" y="248" text-anchor="middle" font-size="11" fill="#59636e">Feb</text>
+      </g><g>
+        <title>Mar 2026 · 86 contributions</title>
+        <rect x="92" y="123.0000" width="18" height="106.0000" rx="2" fill="#1a7f37"/>
+        <text x="101" y="117.0000" text-anchor="middle" font-size="10.5">86</text>
+        <text x="101" y="248" text-anchor="middle" font-size="11" fill="#59636e">Mar</text>
+      </g><g>
+        <title>Apr 2026 · 10 contributions</title>
+        <rect x="123" y="216.6744" width="18" height="12.3256" rx="2" fill="#1a7f37"/>
+        <text x="132" y="210.6744" text-anchor="middle" font-size="10.5">10</text>
+        <text x="132" y="248" text-anchor="middle" font-size="11" fill="#59636e">Apr</text>
+      </g><g>
+        <title>May 2026 · 10 contributions</title>
+        <rect x="154" y="216.6744" width="18" height="12.3256" rx="2" fill="#1a7f37"/>
+        <text x="163" y="210.6744" text-anchor="middle" font-size="10.5">10</text>
+        <text x="163" y="248" text-anchor="middle" font-size="11" fill="#59636e">May</text>
+      </g><g>
+        <title>Jun 2026 · 2 contributions</title>
+        <rect x="185" y="226.5349" width="18" height="2.4651" rx="2" fill="#1a7f37"/>
+        <text x="194" y="220.5349" text-anchor="middle" font-size="10.5">2</text>
+        <text x="194" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jun</text>
+      </g><g>
+        <title>Jul 2026 · 0 contributions</title>
+        <rect x="216" y="229.0000" width="18" height="0.0000" rx="2" fill="#1a7f37"/>
+        <text x="225" y="223.0000" text-anchor="middle" font-size="10.5">0</text>
+        <text x="225" y="248" text-anchor="middle" font-size="11" fill="#59636e">Jul</text>
+      </g><g>
+        <title>Aug 2026 · 1 contributions</title>
+        <rect x="247" y="227.7674" width="18" height="1.2326" rx="2" fill="#1a7f37"/>
+        <text x="256" y="221.7674" text-anchor="middle" font-size="10.5">1</text>
+        <text x="256" y="248" text-anchor="middle" font-size="11" fill="#59636e">Aug</text>
+      </g><g>
+        <title>Sep 2026 · 26 contributions</title>
+        <rect x="278" y="196.9535" width="18" height="32.0465" rx="2" fill="#1a7f37"/>
+        <text x="287" y="190.9535" text-anchor="middle" font-size="10.5">26</text>
+        <text x="287" y="248" text-anchor="middle" font-size="11" fill="#59636e">Sep</text>
+      </g><g>
+        <title>Oct 2026 · 15 contributions</title>
+        <rect x="309" y="210.5116" width="18" height="18.4884" rx="2" fill="#1a7f37"/>
+        <text x="318" y="204.5116" text-anchor="middle" font-size="10.5">15</text>
+        <text x="318" y="248" text-anchor="middle" font-size="11" fill="#59636e">Oct</text>
+      </g><g>
+        <title>Nov 2026 · 29 contributions</title>
+        <rect x="340" y="193.2558" width="18" height="35.7442" rx="2" fill="#1a7f37"/>
+        <text x="349" y="187.2558" text-anchor="middle" font-size="10.5">29</text>
+        <text x="349" y="248" text-anchor="middle" font-size="11" fill="#59636e">Nov</text>
+      </g><g>
+        <title>Dec 2026 · 38 contributions</title>
+        <rect x="371" y="182.1628" width="18" height="46.8372" rx="2" fill="#1a7f37"/>
+        <text x="380" y="176.1628" text-anchor="middle" font-size="10.5">38</text>
+        <text x="380" y="248" text-anchor="middle" font-size="11" fill="#59636e">Dec</text>
+      </g>
+    <text x="24" y="277" font-size="12" fill="#59636e">Public profile calendar</text>
+  </g>
+  </g>
+</svg>
