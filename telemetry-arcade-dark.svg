@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 300" width="850" height="300" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-variant-numeric="tabular-nums">
   <title id="title">Languages by code size and monthly contributions</title>
-  <desc id="description">Python 39.5%, TypeScript 16.2%, Java 9.5%, Dart 9.1%, JavaScript 7.9%, Other languages 17.7%. Public profile calendar: 224 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 20, 2026, UTC.</desc>
+  <desc id="description">Python 39.5%, TypeScript 16.2%, Java 9.5%, Dart 9.1%, JavaScript 7.9%, Other languages 17.7%. Public profile calendar: 225 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 20, 2026, UTC.</desc>
   <style>
     .still { display: none; }
     @media (prefers-reduced-motion: reduce) {
@@ -51,7 +51,7 @@
     <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#0d1117" stroke="#30363d"/>
     <text x="24" y="30" font-size="16" font-weight="650">Monthly contributions</text>
     <text x="24" y="52" font-size="13" fill="#9198a1">Jan 1 – Dec 20, 2026 · UTC</text>
-    <text x="85" y="78" text-anchor="middle" font-size="18" font-weight="650">224</text>
+    <text x="85" y="78" text-anchor="middle" font-size="18" font-weight="650">225</text>
     <text x="85" y="95" text-anchor="middle" font-size="11" fill="#9198a1">Total contributions</text><text x="209" y="78" text-anchor="middle" font-size="18" font-weight="650">66</text>
     <text x="209" y="95" text-anchor="middle" font-size="11" fill="#9198a1">Active days</text><text x="333" y="78" text-anchor="middle" font-size="18" font-weight="650">12d</text>
     <text x="333" y="95" text-anchor="middle" font-size="11" fill="#9198a1">Longest streak</text>
@@ -112,9 +112,9 @@
         <text x="349" y="187.2558" text-anchor="middle" font-size="10.5">29</text>
         <text x="349" y="248" text-anchor="middle" font-size="11" fill="#9198a1">Nov</text>
       </g><g>
-        <title>Dec 2026 · 38 contributions</title>
-        <rect x="371" y="182.1628" width="18" height="46.8372" rx="2" fill="#3fb950"/>
-        <text x="380" y="176.1628" text-anchor="middle" font-size="10.5">38</text>
+        <title>Dec 2026 · 39 contributions</title>
+        <rect x="371" y="180.9302" width="18" height="48.0698" rx="2" fill="#3fb950"/>
+        <text x="380" y="174.9302" text-anchor="middle" font-size="10.5">39</text>
         <text x="380" y="248" text-anchor="middle" font-size="11" fill="#9198a1">Dec</text>
       </g>
     <text x="24" y="277" font-size="12" fill="#9198a1">Public profile calendar</text>
