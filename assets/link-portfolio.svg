@@ -1,7 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 28" width="176" height="28" role="img" aria-label="Portfolio luxury213.github.io">
-  <rect x="0.5" y="0.5" width="175" height="27" rx="6" fill="#161b22" stroke="#30363d"/>
-  <circle cx="17" cy="14" r="5.5" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
-  <line x1="11.5" y1="14" x2="22.5" y2="14" stroke="#38bdf8" stroke-width="1.2"/>
-  <ellipse cx="17" cy="14" rx="2.7" ry="5.5" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
-  <text x="30" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">luxury213.github.io</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 28" width="98" height="28" role="img" aria-label="Portfolio">
+  <style>
+    .surface { fill: #f6f8fa; stroke: #d0d7de; }
+    .icon { fill: none; stroke: #0969da; }
+    .label { fill: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #151b23; stroke: #30363d; }
+      .icon { stroke: #58a6ff; }
+      .label { fill: #f0f6fc; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="97" height="27" rx="6"/>
+  <g class="icon" stroke-width="1.3">
+    <circle cx="17" cy="14" r="5.5"/>
+    <path d="M11.5 14h11"/>
+    <ellipse cx="17" cy="14" rx="2.7" ry="5.5"/>
+  </g>
+  <text class="label" x="30" y="18.5" font-family="system-ui, sans-serif" font-size="13">Portfolio</text>
 </svg>

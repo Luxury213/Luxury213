@@ -1,4 +1,4 @@
-name: Generate Arcade Telemetry & Snake
+name: Generate profile telemetry
 
 on:
   schedule:
@@ -8,35 +8,61 @@ on:
     branches:
       - main
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: profile-telemetry-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Generate Contribution Snake SVGs
-        uses: Platane/snk/svg-only@v3
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#0284c7
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+          persist-credentials: false
 
-      - name: Generate live game telemetry SVGs (Pong, Pac-Man, Breakout)
+      - name: Generate and validate profile SVGs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_telemetry.py --user "${{ github.repository_owner }}" --out-dir dist
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_telemetry.py --user "$PROFILE_USER" --out-dir dist
 
-      - name: Push all generated SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Upload validated SVGs
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: profile-svg
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download validated SVGs
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: profile-svg
+          path: dist
+
+      - name: Publish SVGs to output
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
+          jekyll: false
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
