@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 295" width="420" height="295" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-variant-numeric="tabular-nums">
   <title id="title">Luis De Ávila · Backend, Applied AI &amp; Computer Vision</title>
-  <desc id="description">Cali, Colombia. Systems Engineering at USC. 17 day commits (06:00–18:00) and 22 night commits (18:00–06:00) in UTC−5. Public, non-fork default branches, Sep 21 – Dec 19, 2026.</desc>
+  <desc id="description">Cali, Colombia. Systems Engineering at USC. 20 day commits (06:00–18:00) and 24 night commits (18:00–06:00) in UTC−5. Public, non-fork default branches, Sep 22 – Dec 20, 2026.</desc>
   <style>
     .still { display: none; }
     @media (prefers-reduced-motion: reduce) {
@@ -21,10 +21,10 @@
   <g transform="translate(24 39)">
     <rect width="372" height="88" rx="6" fill="#151b23" stroke="#30363d"/>
     <line x1="186" y1="10" x2="186" y2="78" stroke="#30363d" stroke-dasharray="3 4"/>
-    <text x="93" y="19" text-anchor="middle" font-size="13" font-weight="650" fill="#58a6ff">Day 44% · 17</text>
-    <text x="279" y="19" text-anchor="middle" font-size="13" font-weight="650" fill="#bc8cff">Night 56% · 22</text>
-    <rect x="11" y="38.0769" width="5" height="23.8462" rx="2.5" fill="#58a6ff" class="still"/><rect x="11" y="38.0769" width="5" height="23.8462" rx="2.5" fill="#58a6ff" class="motion"><animate attributeName="y" values="38.0769;39.0769;54.0769;48.0769;38.0769" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/></rect>
-    <rect x="356" y="43.9231" width="5" height="26.1538" rx="2.5" fill="#bc8cff" class="still"/><rect x="356" y="43.9231" width="5" height="26.1538" rx="2.5" fill="#bc8cff" class="motion"><animate attributeName="y" values="43.9231;52.9231;41.9231;36.9231;43.9231" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/></rect>
+    <text x="93" y="19" text-anchor="middle" font-size="13" font-weight="650" fill="#58a6ff">Day 45% · 20</text>
+    <text x="279" y="19" text-anchor="middle" font-size="13" font-weight="650" fill="#bc8cff">Night 55% · 24</text>
+    <rect x="11" y="37.9091" width="5" height="24.1818" rx="2.5" fill="#58a6ff" class="still"/><rect x="11" y="37.9091" width="5" height="24.1818" rx="2.5" fill="#58a6ff" class="motion"><animate attributeName="y" values="37.9091;38.9091;53.9091;47.9091;37.9091" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/></rect>
+    <rect x="356" y="44.0909" width="5" height="25.8182" rx="2.5" fill="#bc8cff" class="still"/><rect x="356" y="44.0909" width="5" height="25.8182" rx="2.5" fill="#bc8cff" class="motion"><animate attributeName="y" values="44.0909;53.0909;42.0909;37.0909;44.0909" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/></rect>
     <circle cx="20" cy="50" r="4" fill="#f0f6fc" class="still"/><circle cx="20" cy="50" r="4" fill="#f0f6fc" class="motion"><animate attributeName="cx" values="20;352;20;352;20" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/><animate attributeName="cy" values="50;66;66;50;50" keyTimes="0;.25;.5;.75;1" dur="4.8s" repeatCount="indefinite"/></circle>
   </g>
     </g>
