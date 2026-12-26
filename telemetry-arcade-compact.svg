@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 612" width="418" height="612" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-variant-numeric="tabular-nums">
   <title id="title">Languages by code size and monthly contributions</title>
-  <desc id="description">Python 41.9%, TypeScript 15.5%, Dart 9.1%, Java 9.1%, JavaScript 7.5%, Other languages 16.9%. Public profile calendar: 229 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 25, 2026, UTC.</desc>
+  <desc id="description">Python 41.9%, TypeScript 15.5%, Dart 9.1%, Java 9.1%, JavaScript 7.5%, Other languages 16.9%. Public profile calendar: 229 contributions, 66 active days, 12-day best streak. Jan 1 – Dec 26, 2026, UTC.</desc>
   <style>
     .still { display: none; }
     @media (prefers-reduced-motion: reduce) {
@@ -50,7 +50,7 @@
   <g fill="#1f2328">
     <rect x=".5" y=".5" width="417" height="299" rx="10" fill="#ffffff" stroke="#d0d7de"/>
     <text x="24" y="30" font-size="16" font-weight="650">Monthly contributions</text>
-    <text x="24" y="52" font-size="13" fill="#59636e">Jan 1 – Dec 25, 2026 · UTC</text>
+    <text x="24" y="52" font-size="13" fill="#59636e">Jan 1 – Dec 26, 2026 · UTC</text>
     <text x="85" y="78" text-anchor="middle" font-size="18" font-weight="650">229</text>
     <text x="85" y="95" text-anchor="middle" font-size="11" fill="#59636e">Total contributions</text><text x="209" y="78" text-anchor="middle" font-size="18" font-weight="650">66</text>
     <text x="209" y="95" text-anchor="middle" font-size="11" fill="#59636e">Active days</text><text x="333" y="78" text-anchor="middle" font-size="18" font-weight="650">12d</text>
